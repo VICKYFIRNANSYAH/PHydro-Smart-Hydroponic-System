@@ -4,6 +4,11 @@ Prototipe antarmuka dashboard web untuk memantau sistem hidroponik: suhu air, pH
 
 > **Status:** prototipe tampilan (HTML statis). Belum terhubung ke sensor atau backend, sehingga data yang tampil adalah contoh.
 
+## Perancangan alat
+Latar belakang, skema sistem, komponen, dan anggaran ada di [docs/perancangan.md](docs/perancangan.md).
+
+![Skema sistem](docs/skema-sistem.png)
+
 ## Menjalankan
 Tidak perlu proses build. Buka `index.html` di peramban, atau jalankan server statis:
 
