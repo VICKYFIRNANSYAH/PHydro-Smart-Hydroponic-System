@@ -1,0 +1,36 @@
+{
+  "redirects": [
+    {
+      "source": "/projects/phydro/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "phydro.firnansyah.web.id"
+        }
+      ],
+      "destination": "https://firnansyah.web.id/projects/phydro/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "phydro.firnansyah.web.id"
+        }
+      ],
+      "destination": "https://firnansyah.web.id/projects/phydro/:path*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/projects/phydro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/projects/phydro/:path*",
+      "destination": "/:path*"
+    }
+  ]
+}
