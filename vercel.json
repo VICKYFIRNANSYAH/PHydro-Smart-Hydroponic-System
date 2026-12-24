@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "phydro.firnansyah.web.id"
+        }
+      ],
+      "destination": "https://firnansyah.web.id/projects/phydro",
+      "permanent": true
+    },
+    {
       "source": "/projects/phydro/:path*",
       "has": [
         {
